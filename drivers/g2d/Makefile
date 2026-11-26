@@ -17,3 +17,4 @@ g2d_sunxi-$(CONFIG_G2D_BUF_CACHED) += g2d_buf_cache.o
 g2d_sunxi-$(CONFIG_G2D_SYNCFENCE) += syncfence.o
 
 ccflags-y += -DDYNAMIC_DEBUG_MODULE
+ccflags-y += -I$(src)

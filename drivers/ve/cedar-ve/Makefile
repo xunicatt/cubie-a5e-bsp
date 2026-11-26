@@ -5,6 +5,7 @@
 
 # ccflags-y += -I $(srctree)/drivers/media/cedar-ve
 ccflags-$(CONFIG_AW_VIDEO_DYNAMIC_DEBUG) += -DDYNAMIC_DEBUG_MODULE
+ccflags-y += -I$(src)
 
 obj-$(CONFIG_AW_VIDEO_ENCODER_DECODER) += sunxi-ve.o
 sunxi-ve-objs := cedar_ve.o rpmsg_ve.o

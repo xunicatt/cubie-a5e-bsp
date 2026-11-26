@@ -10,3 +10,4 @@ obj-$(CONFIG_USB_SUNXI_HCI)      	+= sunxi-hci.o
 obj-$(CONFIG_USB_SUNXI_XHCI)     	+= xhci_sunxi.o
 
 ccflags-y += -DDYNAMIC_DEBUG_MODULE
+ccflags-y += -I$(src)
